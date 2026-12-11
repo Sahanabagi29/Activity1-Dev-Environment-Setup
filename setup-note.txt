@@ -1,0 +1,9 @@
+**Activity 1 – Setup Note**
+
+1. I installed and configured Visual Studio Code on my Windows laptop.
+2. I installed the Microsoft C/C++ extension.
+3. I configured the MSYS2 GCC compiler and added it to the PATH environment variable.
+4. The GCC version command worked successfully.
+5. However, Windows Application Control blocked the internal GCC compiler file `cc1.exe`.
+6. I checked the compiler file and confirmed that it exists.
+7. I kept my system security settings unchanged and saved my C program for further testing.
